@@ -1,0 +1,169 @@
+[gd_scene load_steps=2 format=3 uid://unique_id_placeholder]
+
+[ext_resource type="Script" path="res://scenes/options_menu.gd" id="1"]
+
+[node name="OptionsMenu" type="Control"]
+script = ExtResource("1")
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.1, 0.1, 0.15, 1)
+
+[node name="Title" type="Label" parent="."]
+anchor_top = 0.0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = 50
+offset_bottom = 120
+offset_left = -200
+offset_right = 200
+horizontal_alignment = 1
+text = "OPTIONS"
+theme_override_font_sizes/font_size = 48
+theme_override_colors/font_color = Color(0.9, 0.7, 0.2, 1)
+
+[node name="TabsContainer" type="TabContainer" parent="."]
+anchor_top = 0.0
+anchor_bottom = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = 150
+offset_bottom = -100
+offset_left = -300
+offset_right = 300
+
+[node name="VideoTab" type="VBoxContainer" parent="TabsContainer"]
+title = "Video"
+
+[node name="FullscreenCheck" type="CheckButton" parent="VideoTab"]
+text = "Fullscreen"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="VSyncCheck" type="CheckButton" parent="VideoTab"]
+text = "VSync"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ResolutionLabel" type="Label" parent="VideoTab"]
+text = "Resolution:"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ResolutionOption" type="OptionButton" parent="VideoTab"]
+custom_minimum_size = Vector2(200, 40)
+
+[node name="AudioTab" type="VBoxContainer" parent="TabsContainer"]
+title = "Audio"
+
+[node name="MasterLabel" type="Label" parent="AudioTab"]
+text = "Master Volume"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="MasterSlider" type="HSlider" parent="AudioTab"]
+min_value = -80
+max_value = 0
+step = 1
+value = 0
+custom_minimum_size = Vector2(200, 40)
+
+[node name="MusicLabel" type="Label" parent="AudioTab"]
+text = "Music Volume"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="MusicSlider" type="HSlider" parent="AudioTab"]
+min_value = -80
+max_value = 0
+step = 1
+value = 0
+custom_minimum_size = Vector2(200, 40)
+
+[node name="SFXLabel" type="Label" parent="AudioTab"]
+text = "SFX Volume"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="SFXSlider" type="HSlider" parent="AudioTab"]
+min_value = -80
+max_value = 0
+step = 1
+value = 0
+custom_minimum_size = Vector2(200, 40)
+
+[node name="GameplayTab" type="VBoxContainer" parent="TabsContainer"]
+title = "Gameplay"
+
+[node name="HitStopCheck" type="CheckButton" parent="GameplayTab"]
+text = "Hit Stop Enabled"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ScreenShakeLabel" type="Label" parent="GameplayTab"]
+text = "Screen Shake Intensity"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ScreenShakeSlider" type="HSlider" parent="GameplayTab"]
+min_value = 0
+max_value = 1
+step = 0.1
+value = 1
+custom_minimum_size = Vector2(200, 40)
+
+[node name="InputBufferLabel" type="Label" parent="GameplayTab"]
+text = "Input Buffer (frames)"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="InputBufferSlider" type="HSlider" parent="GameplayTab"]
+min_value = 0
+max_value = 16
+step = 1
+value = 8
+custom_minimum_size = Vector2(200, 40)
+
+[node name="AccessibilityTab" type="VBoxContainer" parent="TabsContainer"]
+title = "Accessibility"
+
+[node name="ReduceShakeLabel" type="Label" parent="AccessibilityTab"]
+text = "Reduce Screen Shake"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ReduceShakeSlider" type="HSlider" parent="AccessibilityTab"]
+min_value = 0
+max_value = 1
+step = 0.1
+value = 0
+custom_minimum_size = Vector2(200, 40)
+
+[node name="ReduceFlashCheck" type="CheckButton" parent="AccessibilityTab"]
+text = "Reduce Flashing Effects"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ColorblindLabel" type="Label" parent="AccessibilityTab"]
+text = "Colorblind Mode"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ColorblindOption" type="OptionButton" parent="AccessibilityTab"]
+custom_minimum_size = Vector2(200, 40)
+
+[node name="AutoBlockCheck" type="CheckButton" parent="AccessibilityTab"]
+text = "Auto Block (Hold Back)"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="SimplifiedControlsCheck" type="CheckButton" parent="AccessibilityTab"]
+text = "Simplified Controls"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="ControlsTab" type="VBoxContainer" parent="TabsContainer"]
+title = "Controls"
+
+[node name="RebindButton" type="Button" parent="ControlsTab"]
+text = "Rebind Controls"
+custom_minimum_size = Vector2(200, 50)
+
+[node name="BackButton" type="Button" parent="."]
+anchor_bottom = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_bottom = -50
+offset_left = -100
+offset_right = 100
+text = "BACK"
+custom_minimum_size = Vector2(200, 50)

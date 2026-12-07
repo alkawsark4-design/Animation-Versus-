@@ -1,0 +1,36 @@
+[gd_resource type="CharacterData" load_steps=2 format=3 uid://unique_id_placeholder]
+
+[sub_resource type="CharacterData" id="CharacterData_tsc"]
+character_id = "tsc"
+display_name = "The Second Coming"
+archetype = "all-rounder"
+max_health = 10000
+walk_speed = 200.0
+run_speed = 350.0
+backdash_speed = 400.0
+backdash_duration = 0.2
+backdash_invincibility = 0.08
+air_dash_count = 1
+air_dash_speed = 500.0
+air_dash_duration = 0.15
+double_jump = true
+jump_height = 280.0
+jump_duration = 0.4
+gravity_scale = 1.0
+fast_fall_multiplier = 2.0
+wall_jump = true
+wall_cling = false
+max_node_meter = 4
+node_meter_gain_rate = 1.0
+unique_mechanic = "pencil"
+unique_resource = "pencil_tool"
+unique_resource_max = 100.0
+sprite_path = "res://assets/characters/tsc/spritesheet.png"
+portrait_path = "res://assets/characters/tsc/portrait.png"
+palette_count = 8
+hitbox_color = Color(1, 0.3, 0.3, 1)
+hurtbox_color = Color(0.3, 1, 0.3, 1)
+normals = ["5A", "5B", "5C", "5U", "5D", "5F", "5Bk", "2A", "2B", "2C", "2U", "2D", "jA", "jB", "jC", "jU", "jD"]
+specials = ["236S", "236U", "236D", "214S", "623S", "22S"]
+throws = ["throw_f", "throw_b", "air_throw_f", "air_throw_b"]
+node_moves = ["node_throw", "node_crush", "node_jump", "node_special"]

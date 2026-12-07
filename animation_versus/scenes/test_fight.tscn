@@ -1,0 +1,49 @@
+[gd_scene load_steps=4 format=3 uid://unique_id_placeholder]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/tsc.tscn" id="1"]
+[ext_resource type="Script" path="res://scenes/test_fight.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/characters/character_base.tscn" id="3"]
+
+[node name="TestFight" type="Node2D"]
+script = ExtResource("2")
+
+[node name="Player1" instance=ExtResource("1")]
+position = Vector2(300, 500)
+player_index = 0
+
+[node name="Player2" instance=ExtResource("1")]
+position = Vector2(980, 500)
+player_index = 1
+
+[node name="Ground" type="StaticBody2D" parent="."]
+position = Vector2(640, 600)
+
+[node name="GroundShape" type="CollisionShape2D" parent="Ground"]
+shape = RectangleShape2D {
+	size = Vector2(1280, 100)
+}
+
+[node name="WallLeft" type="StaticBody2D" parent="."]
+position = Vector2(0, 360)
+
+[node name="WallLeftShape" type="CollisionShape2D" parent="WallLeft"]
+shape = RectangleShape2D {
+	size = Vector2(50, 720)
+}
+
+[node name="WallRight" type="StaticBody2D" parent="."]
+position = Vector2(1280, 360)
+
+[node name="WallRightShape" type="CollisionShape2D" parent="WallRight"]
+shape = RectangleShape2D {
+	size = Vector2(50, 720)
+}
+
+[node name="Camera2D" type="Camera2D" parent="."]
+enabled = true
+zoom = Vector2(1, 1)
+limit_left = 0
+limit_right = 1280
+limit_top = 0
+limit_bottom = 720
+drag_margin = Vector2(200, 150)

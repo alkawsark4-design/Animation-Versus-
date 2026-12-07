@@ -1,0 +1,151 @@
+[application]
+config/name="Animation VERSUS"
+config/icon="res://assets/ui/icon.svg"
+run/main_scene="res://scenes/main_menu.tscn"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+window/size/fullscreen_mode=2
+rendering/quality/filters/texture_filter_nearest=true
+rendering/quality/filters/texture_filter_nearest_mipmaps=true
+
+[physics]
+physics/common/physics_interpolation=true
+physics/common/physics_ticks_per_second=60
+physics/common/max_physics_steps_per_frame=8
+physics/2d/default_gravity=980
+
+[physics_2d]
+# Collision layers (bit 1 = layer 1, bit 2 = layer 2, etc.)
+# Layer 1: World (floors, walls, platforms)
+# Layer 2: Player (hurtboxes)
+# Layer 3: Hitbox (attack hitboxes)
+# Layer 4: Projectile (projectiles)
+# Layer 5: Pickup (items, orbs)
+# Layer 6: Hazard (spikes, fire)
+# Layer 7: Grab (throw hitboxes)
+# Layer 8: CameraBoundary
+
+[input]
+# Movement
+move_left = {
+	deadzone = 0.15
+	events = [ { "type": "Key", "keycode": 37, "physical_keycode": 37 }, { "type": "JoyAxis", "axis": 0, "axis_value": -1.0 } ]
+}
+move_right = {
+	deadzone = 0.15
+	events = [ { "type": "Key", "keycode": 39, "physical_keycode": 39 }, { "type": "JoyAxis", "axis": 0, "axis_value": 1.0 } ]
+}
+move_up = {
+	deadzone = 0.15
+	events = [ { "type": "Key", "keycode": 38, "physical_keycode": 38 }, { "type": "JoyAxis", "axis": 1, "axis_value": -1.0 } ]
+}
+move_down = {
+	deadzone = 0.15
+	events = [ { "type": "Key", "keycode": 40, "physical_keycode": 40 }, { "type": "JoyAxis", "axis": 1, "axis_value": 1.0 } ]
+}
+
+# Combat
+attack_light = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 90, "physical_keycode": 90 }, { "type": "JoyButton", "button_index": 0 } ]
+}
+attack_medium = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 88, "physical_keycode": 88 }, { "type": "JoyButton", "button_index": 1 } ]
+}
+attack_heavy = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 67, "physical_keycode": 67 }, { "type": "JoyButton", "button_index": 2 } ]
+}
+special = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 86, "physical_keycode": 86 }, { "type": "JoyButton", "button_index": 3 } ]
+}
+
+# Special directions (held with special)
+special_neutral = {
+	deadzone = 0.5
+	events = []
+}
+special_up = {
+	deadzone = 0.5
+	events = []
+}
+special_down = {
+	deadzone = 0.5
+	events = []
+}
+special_forward = {
+	deadzone = 0.5
+	events = []
+}
+special_back = {
+	deadzone = 0.5
+	events = []
+}
+
+# Defense
+block = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 65, "physical_keycode": 65 }, { "type": "JoyButton", "button_index": 4 } ]
+}
+grab = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 83, "physical_keycode": 83 }, { "type": "JoyButton", "button_index": 5 } ]
+}
+dash = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 16, "physical_keycode": 16 }, { "type": "JoyButton", "button_index": 6 } ]
+}
+
+# Movement
+jump = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 32, "physical_keycode": 32 }, { "type": "JoyButton", "button_index": 7 } ]
+}
+
+# Node Meter
+node_guard = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 81, "physical_keycode": 81 }, { "type": "JoyButton", "button_index": 9 } ]
+}
+node_throw = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 87, "physical_keycode": 87 }, { "type": "JoyButton", "button_index": 10 } ]
+}
+node_crush = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 69, "physical_keycode": 69 }, { "type": "JoyButton", "button_index": 11 } ]
+}
+node_jump = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 82, "physical_keycode": 82 }, { "type": "JoyButton", "button_index": 8 } ]
+}
+node_special = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 84, "physical_keycode": 84 }, { "type": "JoyButton", "button_index": 12 } ]
+}
+
+# System
+pause = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 27, "physical_keycode": 27 }, { "type": "JoyButton", "button_index": 13 } ]
+}
+taunt = {
+	deadzone = 0.5
+	events = [ { "type": "Key", "keycode": 49, "physical_keycode": 49 }, { "type": "JoyButton", "button_index": 14 } ]
+}
+
+[autoload]
+GameManager="*res://autoloads/game_manager.gd"
+InputManager="*res://autoloads/input_manager.gd"
+SignalBus="*res://autoloads/signal_bus.gd"
+SaveManager="*res://autoloads/save_manager.gd"
+AudioManager="*res://autoloads/audio_manager.gd"
+
+[rendering]
+rendering/2d/canvas_textures/default_texture_filter=0
+rendering/2d/canvas_textures/default_texture_repeat=0

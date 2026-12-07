@@ -1,0 +1,121 @@
+[gd_scene load_steps=2 format=3 uid://unique_id_placeholder]
+
+[ext_resource type="Script" path="res://scenes/character_select.gd" id="1"]
+
+[node name="CharacterSelect" type="Control"]
+script = ExtResource("1")
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.1, 0.1, 0.15, 1)
+
+[node name="Title" type="Label" parent="."]
+anchor_top = 0.0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = 50
+offset_bottom = 120
+offset_left = -300
+offset_right = 300
+horizontal_alignment = 1
+text = "SELECT CHARACTER"
+theme_override_font_sizes/font_size = 48
+theme_override_colors/font_color = Color(0.9, 0.7, 0.2, 1)
+
+[node name="P1Label" type="Label" parent="."]
+anchor_top = 0.0
+anchor_left = 0.25
+anchor_right = 0.25
+offset_top = 150
+offset_bottom = 190
+offset_left = -100
+offset_right = 100
+horizontal_alignment = 1
+text = "PLAYER 1"
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.3, 0.7, 1, 1)
+
+[node name="P2Label" type="Label" parent="."]
+anchor_top = 0.0
+anchor_left = 0.75
+anchor_right = 0.75
+offset_top = 150
+offset_bottom = 190
+offset_left = -100
+offset_right = 100
+horizontal_alignment = 1
+text = "PLAYER 2"
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(1, 0.3, 0.3, 1)
+
+[node name="CharacterGrid" type="GridContainer" parent="."]
+anchor_top = 0.0
+anchor_bottom = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = 220
+offset_bottom = -120
+offset_left = -400
+offset_right = 400
+columns = 6
+
+[node name="TSCButton" type="TextureButton" parent="CharacterGrid"]
+custom_minimum_size = Vector2(120, 120)
+tooltip_text = "The Second Coming - All-Rounder\nPencil Tool: Draw platforms & projectiles"
+
+[node name="RedButton" type="TextureButton" parent="CharacterGrid"]
+custom_minimum_size = Vector2(120, 120)
+disabled = true
+tooltip_text = "Red - Rushdown\nAnimal Spirit Martial Arts"
+
+[node name="YellowButton" type="TextureButton" parent="CharacterGrid"]
+custom_minimum_size = Vector2(120, 120)
+disabled = true
+tooltip_text = "Yellow - Zoner\nLaptop Code Projectiles"
+
+[node name="GreenButton" type="TextureButton" parent="CharacterGrid"]
+custom_minimum_size = Vector2(120, 120)
+disabled = true
+tooltip_text = "Green - Hybrid Grappler\nFishing Rod & Guitar"
+
+[node name="BlueButton" type="TextureButton" parent="CharacterGrid"]
+custom_minimum_size = Vector2(120, 120)
+disabled = true
+tooltip_text = "Blue - Zoner/Combo\nPotions & Portals"
+
+[node name="PurpleButton" type="TextureButton" parent="CharacterGrid"]
+custom_minimum_size = Vector2(120, 120)
+disabled = true
+tooltip_text = "Purple - Aerial\nWings & Fireworks"
+
+[node name="ConfirmButton" type="Button" parent="."]
+anchor_bottom = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_bottom = -50
+offset_left = -100
+offset_right = 100
+text = "CONFIRM"
+disabled = true
+custom_minimum_size = Vector2(200, 50)
+
+[node name="BackButton" type="Button" parent="."]
+anchor_bottom = 1.0
+anchor_left = 0.0
+anchor_right = 0.0
+offset_bottom = -50
+offset_left = 50
+offset_right = 150
+text = "BACK"
+custom_minimum_size = Vector2(100, 50)
+
+[node name="StagePreview" type="Panel" parent="."]
+anchor_bottom = 1.0
+anchor_right = 1.0
+offset_bottom = -50
+offset_top = -150
+offset_right = -50
+offset_left = -350

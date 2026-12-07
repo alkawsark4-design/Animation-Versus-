@@ -1,0 +1,98 @@
+[gd_scene load_steps=2 format=3 uid://unique_id_placeholder]
+
+[ext_resource type="Script" path="res://scenes/main_menu.gd" id="1"]
+
+[node name="MainMenu" type="Control"]
+script = ExtResource("1")
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 0
+offset_bottom = 0
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.1, 0.1, 0.15, 1)
+
+[node name="Title" type="Label" parent="."]
+anchor_top = 0.5
+anchor_bottom = 0.5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = -200
+offset_bottom = -150
+offset_left = -400
+offset_right = 400
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "ANIMATION VERSUS"
+theme_override_font_sizes/font_size = 64
+theme_override_colors/font_color = Color(0.9, 0.7, 0.2, 1)
+
+[node name="Subtitle" type="Label" parent="."]
+anchor_top = 0.5
+anchor_bottom = 0.5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = -140
+offset_bottom = -100
+offset_left = -300
+offset_right = 300
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Animator vs. Animation Fighting Game"
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.7, 0.7, 0.8, 1)
+
+[node name="MenuContainer" type="VBoxContainer" parent="."]
+anchor_top = 0.5
+anchor_bottom = 0.5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_top = 0
+offset_bottom = 200
+offset_left = -150
+offset_right = 150
+
+[node name="VSButton" type="Button" parent="MenuContainer"]
+text = "VS MODE (Local)"
+custom_minimum_size = Vector2(300, 50)
+
+[node name="TrainingButton" type="Button" parent="MenuContainer"]
+text = "TRAINING MODE"
+custom_minimum_size = Vector2(300, 50)
+
+[node name="RogueliteButton" type="Button" parent="MenuContainer"]
+text = "ROGUELITE MODE"
+custom_minimum_size = Vector2(300, 50)
+disabled = true
+
+[node name="StoryButton" type="Button" parent="MenuContainer"]
+text = "STORY MODE"
+custom_minimum_size = Vector2(300, 50)
+disabled = true
+
+[node name="OnlineButton" type="Button" parent="MenuContainer"]
+text = "ONLINE VS"
+custom_minimum_size = Vector2(300, 50)
+disabled = true
+
+[node name="OptionsButton" type="Button" parent="MenuContainer"]
+text = "OPTIONS"
+custom_minimum_size = Vector2(300, 50)
+
+[node name="QuitButton" type="Button" parent="MenuContainer"]
+text = "QUIT"
+custom_minimum_size = Vector2(300, 50)
+
+[node name="VersionLabel" type="Label" parent="."]
+anchor_bottom = 1.0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_bottom = -20
+offset_left = -100
+offset_right = 100
+horizontal_alignment = 1
+text = "Pre-Alpha v0.1.0 | Prototype"
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.5, 0.5, 0.6, 1)

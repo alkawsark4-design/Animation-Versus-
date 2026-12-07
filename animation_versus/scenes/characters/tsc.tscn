@@ -1,0 +1,353 @@
+[gd_scene load_steps=3 format=3 uid://unique_id_placeholder]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/character_base.tscn" id="1"]
+[ext_resource type="Script" path="res://scenes/characters/tsc.gd" id="2"]
+[ext_resource type="Resource" path="res://data/characters/tsc.tres" id="3"]
+
+[node name="TSC" instance=ExtResource("1")]
+script = ExtResource("2")
+
+character_data = ExtResource("3")
+player_index = 0
+
+[node name="AnimationPlayer" parent="."]
+anims/attack_5A = SubResource("anim_attack_5A")
+anims/attack_5B = SubResource("anim_attack_5B")
+anims/attack_5C = SubResource("anim_attack_5C")
+anims/attack_236S = SubResource("anim_attack_236S")
+anims/idle = SubResource("anim_idle")
+anims/walk = SubResource("anim_walk")
+anims/run = SubResource("anim_run")
+anims/jump_start = SubResource("anim_jump_start")
+anims/jump_rising = SubResource("anim_jump_rising")
+anims/jump_falling = SubResource("anim_jump_falling")
+anims/double_jump = SubResource("anim_double_jump")
+anims/air_dash = SubResource("anim_air_dash")
+anims/wall_jump = SubResource("anim_wall_jump")
+anims/hitstun = SubResource("anim_hitstun")
+anims/blockstun = SubResource("anim_blockstun")
+anims/knockdown = SubResource("anim_knockdown")
+anims/getup = SubResource("anim_getup")
+anims/stunned = SubResource("anim_stunned")
+anims/node_guard = SubResource("anim_node_guard")
+anims/dead = SubResource("anim_dead")
+
+[sub_resource type="Animation" id="anim_idle"]
+length = 1.0
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["idle"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_walk"]
+length = 0.5
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["walk"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_run"]
+length = 0.4
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["run"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_jump_start"]
+length = 0.1
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["jump_start"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_jump_rising"]
+length = 0.3
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["jump_rising"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_jump_falling"]
+length = 0.3
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["jump_falling"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_double_jump"]
+length = 0.2
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["double_jump"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_air_dash"]
+length = 0.15
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["air_dash"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_wall_jump"]
+length = 0.2
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["wall_jump"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_attack_5A"]
+length = 0.25
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["attack_5A"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_attack_5B"]
+length = 0.4
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["attack_5B"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_attack_5C"]
+length = 0.58
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["attack_5C"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_attack_236S"]
+length = 0.67
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["attack_236S"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_hitstun"]
+length = 0.3
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["hitstun"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_blockstun"]
+length = 0.2
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["blockstun"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_knockdown"]
+length = 1.0
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["knockdown"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_getup"]
+length = 0.5
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["getup"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_stunned"]
+length = 0.5
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["stunned"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_node_guard"]
+length = 0.3
+loop = true
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["node_guard"],
+			"transitions": [1]
+		}
+	}
+]
+
+[sub_resource type="Animation" id="anim_dead"]
+length = 2.0
+loop = false
+tracks = [
+	{
+		"type": "value",
+		"name": "Sprite:animation",
+		"interp": 0,
+		"keys": {
+			"times": [0],
+			"values": ["dead"],
+			"transitions": [1]
+		}
+	}
+]
