@@ -17,17 +17,6 @@ physics/common/physics_ticks_per_second=60
 physics/common/max_physics_steps_per_frame=8
 physics/2d/default_gravity=980
 
-[physics_2d]
-# Collision layers (bit 1 = layer 1, bit 2 = layer 2, etc.)
-# Layer 1: World (floors, walls, platforms)
-# Layer 2: Player (hurtboxes)
-# Layer 3: Hitbox (attack hitboxes)
-# Layer 4: Projectile (projectiles)
-# Layer 5: Pickup (items, orbs)
-# Layer 6: Hazard (spikes, fire)
-# Layer 7: Grab (throw hitboxes)
-# Layer 8: CameraBoundary
-
 [input]
 # Movement
 move_left = {
